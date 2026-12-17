@@ -1,5 +1,4 @@
 ﻿using Clinic_Mangement_system.Contexts;
-using Clinic_Mangement_system.DataSeeding;
 using Microsoft.EntityFrameworkCore;
 
 namespace Clinic_Mangement_system
@@ -18,7 +17,7 @@ namespace Clinic_Mangement_system
                 logger.LogInformation($"Applying{PendingMigration.Count}Pending Migration");
                 await dbContext.Database.MigrateAsync();
             }
-            var folderpath = Path.Combine(app.Environment.ContentRootPath,"DataSeeding","Files");
+            var folderpath = Path.Combine(app.Environment.ContentRootPath, "DataSeeding", "Files");
             await ClinicDataSeeder.SeedAsync(dbContext, folderpath, logger);
             return app;
         }

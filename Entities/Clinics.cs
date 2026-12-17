@@ -7,5 +7,7 @@
         public string speciality {  get; set; } = default!;
         public string Phone {  get; set; } = default!;
         public bool IsActive {  get; set; }= true;
+        public ICollection<Doctors> Doctors { get; set; } = default!;
+
     }
 }

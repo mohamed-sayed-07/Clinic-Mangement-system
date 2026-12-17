@@ -6,11 +6,11 @@ namespace Clinic_Mangement_system.Controllers
 {
     [ApiController]
     [Route("api/[Controller]")]
-    public class ClinicController : ControllerBase
+    public class ClinicsController : ControllerBase
     {
         private IClinicService _ClinicRepository;
 
-        public ClinicController(IClinicService clinicRepository)
+        public ClinicsController(IClinicService clinicRepository)
         {
             _ClinicRepository = clinicRepository;
         }

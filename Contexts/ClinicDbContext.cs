@@ -11,6 +11,7 @@ namespace Clinic_Mangement_system.Contexts
 
         }
         public DbSet<Clinics> Clinics { get; set; }
+        public DbSet<Doctors> Doctors { get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
